@@ -11065,6 +11065,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://whatsonfreetv.com/channel/wcnc</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://whatsonfreetv.com/channel/weathernation</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
