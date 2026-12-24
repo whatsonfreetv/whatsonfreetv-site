@@ -499,6 +499,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://whatsonfreetv.com/channel/america-says</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://whatsonfreetv.com/channel/america-s-funniest-home-videos</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -2636,6 +2642,12 @@
   </url>
   <url>
     <loc>https://whatsonfreetv.com/channel/dawson-s-creek</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsonfreetv.com/channel/dawson-s-creek-party-of-five</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -10064,6 +10076,12 @@
   </url>
   <url>
     <loc>https://whatsonfreetv.com/channel/the-sherlock-holmes-channel</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsonfreetv.com/channel/the-shield-rescue-me</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
