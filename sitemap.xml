@@ -3571,6 +3571,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://whatsonfreetv.com/channel/filmrise</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://whatsonfreetv.com/channel/filmrise-action</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
